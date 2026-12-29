@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "upholstery-fabric",
+  "title": "Upholstery fabric",
+  "description": "Hard-wearing woven seat fabric for Blender and Cycles in six colours, with stains, fading and pilling.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/upholstery-fabric",
+  "tags": [
+    "chair",
+    "fabric",
+    "furniture",
+    "modern",
+    "office",
+    "upholstery"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  }
+}
