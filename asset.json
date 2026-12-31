@@ -1,23 +1,54 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "upholstery-fabric",
   "title": "Upholstery fabric",
   "description": "Hard-wearing woven seat fabric for Blender and Cycles in six colours, with stains, fading and pilling.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/upholstery-fabric",
-  "tags": [
-    "chair",
-    "fabric",
-    "furniture",
-    "modern",
-    "office",
-    "upholstery"
-  ],
+  "tags": ["chair", "fabric", "furniture", "modern", "office", "upholstery"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Brown woven fabric",
+        "kind": "material",
+        "file": "Upholstery fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
+      {
+        "name": "Burgundy woven fabric",
+        "kind": "material",
+        "file": "Upholstery fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
+      {
+        "name": "Charcoal woven fabric",
+        "kind": "material",
+        "file": "Upholstery fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
+      {
+        "name": "Green woven fabric",
+        "kind": "material",
+        "file": "Upholstery fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
+      {
+        "name": "Grey woven fabric",
+        "kind": "material",
+        "file": "Upholstery fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
+      {
+        "name": "Navy woven fabric",
+        "kind": "material",
+        "file": "Upholstery fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      }
+    ]
   }
 }
